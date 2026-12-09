@@ -2,6 +2,9 @@
 
 /**
  * Make a coupon code only discount if the rental dates are within a specific range
+ *
+ * No longer needed from Rental Products 7.2.0, which has this built in: edit the coupon, go to the
+ * Usage restriction tab, and set Rentals from and Rentals to. Remove this snippet before using them.
  * 
  * @param  $NumberUtil::round
  * @param  $discounting_amount
